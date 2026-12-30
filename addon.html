@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>天賦數字｜紅包袋加購 NT$188・限量 100 組</title>
+<meta name="description" content="數字主人・天賦密碼 皮革紅包袋加購，限量 100 組，售價 NT$188。金錢靈氣 × 顯化加速，進財・守財・心願實現。">
+<style>
+  :root{
+    --bg:#0f0c08; --panel:#171208; --gold:#c9a24d; --gold-2:#eed88f;
+    --ink:#f3ead6; --muted:#a5936f; --line:#38301f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:"Noto Serif TC","Songti TC",serif;line-height:1.75;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:540px;margin:0 auto;padding:28px 16px 48px;animation:fade .8s ease both}
+  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .card{background:var(--panel);border:1px solid var(--gold);border-radius:18px;overflow:hidden}
+  .hero{width:100%;display:block}
+  .body{padding:28px 26px 34px}
+  .kicker{text-align:center;font-size:14px;letter-spacing:.34em;color:var(--muted)}
+  .title{text-align:center;font-size:26px;letter-spacing:.12em;color:var(--gold-2);font-weight:700;margin-top:6px}
+  .sub{text-align:center;font-size:15.5px;color:var(--muted);letter-spacing:.1em;margin-top:8px}
+  .rule{width:44px;height:1px;background:var(--gold);margin:22px auto;opacity:.85}
+  .pricebox{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line);
+    border-radius:14px;padding:16px 20px;background:rgba(201,162,77,.06)}
+  .pricebox .lbl{font-size:15px;letter-spacing:.24em;color:var(--muted)}
+  .pricebox .price{font-size:34px;color:var(--gold-2);font-weight:700;letter-spacing:.04em}
+  .pricebox .price small{font-size:16px;color:var(--muted);font-weight:400}
+  .limit{margin-top:12px;text-align:center;font-size:15px;letter-spacing:.3em;color:#ff9d9d}
+  label{display:block;font-size:14px;letter-spacing:.3em;color:var(--gold);margin:26px 0 2px}
+  label:first-child{margin-top:20px}
+  input,select{width:100%;background:transparent;border:none;border-bottom:1px solid var(--line);border-radius:0;
+    color:var(--ink);font-size:19px;padding:11px 2px;font-family:inherit;letter-spacing:.04em}
+  select option{color:#171208}
+  input::placeholder{color:#6b5d43;font-size:16px}
+  input:focus,select:focus{outline:none;border-bottom-color:var(--gold)}
+  .total{display:flex;justify-content:space-between;align-items:baseline;margin-top:28px;
+    border-top:1px dashed var(--line);padding-top:16px}
+  .total .tl{font-size:15px;letter-spacing:.28em;color:var(--muted)}
+  .total .tv{font-size:28px;color:var(--gold-2);font-weight:700}
+  .err{display:none;color:#ff9d9d;font-size:14.5px;margin-top:16px;text-align:center;letter-spacing:.06em}
+  button{width:100%;margin-top:30px;background:linear-gradient(180deg,#cd2831,#93161d);color:#ffeec2;
+    border:1px solid #d8b25e;border-radius:999px;font-size:18.5px;letter-spacing:.42em;text-indent:.42em;
+    padding:18px 0;font-family:inherit;cursor:pointer}
+  .privacy{text-align:center;font-size:13.5px;color:var(--muted);margin-top:20px;letter-spacing:.14em}
+  .done{display:none;text-align:center;padding:12px 10px 6px}
+  .done .big{font-size:25px;color:var(--gold-2);letter-spacing:.3em;text-indent:.3em;margin-bottom:10px}
+  .done p{color:var(--muted);font-size:16px;letter-spacing:.08em}
+  .orderbox{display:none;text-align:left;background:rgba(201,162,77,.07);border:1px solid var(--line);
+    border-radius:12px;padding:16px 18px;margin-top:18px;font-size:16.5px;white-space:pre-wrap;word-break:break-all}
+  .linebtn{display:none;width:100%;margin-top:18px;background:#06c755;color:#fff;border:none;
+    letter-spacing:.3em;text-indent:.3em;text-decoration:none;text-align:center;border-radius:999px;
+    padding:16px 0;font-size:17.5px}
+  .copybtn{display:none;width:100%;margin-top:12px;background:transparent;color:var(--gold-2);
+    border:1px solid var(--gold);letter-spacing:.3em;text-indent:.3em;padding:13px 0;font-size:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <img class="hero" src="assets/hero-bags.jpg" alt="數字主人 天賦密碼 皮革紅包袋">
+    <div class="body">
+      <div class="kicker">數 字 主 人 ・ 天 賦 密 碼</div>
+      <div class="title">皮革紅包袋｜加購</div>
+      <div class="sub">金錢靈氣 × 顯化加速<br>進財 ・ 守財 ・ 心願實現</div>
+      <div class="rule"></div>
+
+      <div class="pricebox">
+        <div class="lbl">加 購 價</div>
+        <div class="price"><small>NT$</small> 188 <small>/ 組</small></div>
+      </div>
+      <div class="limit">限 量 100 組 ・ 售 完 為 止</div>
+
+      <form id="orderForm" novalidate>
+        <label for="fName">大 名</label>
+        <input id="fName" type="text" placeholder="請輸入收件人姓名" autocomplete="name">
+        <label for="fPhone">聯 絡 電 話</label>
+        <input id="fPhone" type="tel" placeholder="09 開頭共 10 碼" autocomplete="tel" inputmode="numeric">
+        <label for="fAddr">收 件 地 址</label>
+        <input id="fAddr" type="text" placeholder="郵遞區號＋縣市區路號" autocomplete="street-address">
+        <label for="fQty">加 購 數 量</label>
+        <select id="fQty">
+          <option value="1">1 組</option><option value="2">2 組</option><option value="3">3 組</option>
+          <option value="4">4 組</option><option value="5">5 組</option><option value="6">6 組</option>
+          <option value="7">7 組</option><option value="8">8 組</option><option value="9">9 組</option>
+          <option value="10">10 組</option>
+        </select>
+        <div class="total"><div class="tl">總 金 額</div><div class="tv" id="totalTv">NT$ 188</div></div>
+        <div class="err" id="err"></div>
+        <button type="submit">產 生 訂 購 資 訊</button>
+        <div class="privacy">按下後會產生訂購資訊，再傳到官方 LINE 完成訂購與付款確認</div>
+      </form>
+
+      <div class="done" id="done">
+        <div class="big">訂購資訊已產生</div>
+        <p>請複製下方資訊，前往官方 LINE 貼上傳送，<br>我們確認付款後就會把紅包袋寄出。</p>
+      </div>
+      <div class="orderbox" id="orderBox"></div>
+      <button class="copybtn" id="copyBtn" type="button">複 製 訂 購 資 訊</button>
+      <a class="linebtn" id="lineBtn" href="https://line.me/R/ti/p/@866lmthj" target="_blank" rel="noopener">前 往 官 方 LINE 傳 送</a>
+    </div>
+  </div>
+</div>
+<script>
+  var PRICE = 188;
+  var qtyEl = document.getElementById('fQty');
+  var totalTv = document.getElementById('totalTv');
+  function updTotal(){ totalTv.textContent = 'NT$ ' + (PRICE * parseInt(qtyEl.value,10)).toLocaleString('en-US'); }
+  qtyEl.addEventListener('change', updTotal); updTotal();
+
+  document.getElementById('orderForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var phone = document.getElementById('fPhone').value.trim();
+    var addr = document.getElementById('fAddr').value.trim();
+    var qty = parseInt(qtyEl.value,10);
+    var err = document.getElementById('err');
+    function fail(msg){ err.textContent = msg; err.style.display = 'block'; }
+    err.style.display = 'none';
+    if(!name) return fail('請填寫大名');
+    if(!/^\d{10}$/.test(phone)) return fail('電話請填 10 碼數字');
+    if(!addr) return fail('請填寫收件地址');
+    var total = PRICE * qty;
+    var text = '【紅包袋加購訂購】\n姓名：' + name + '\n電話：' + phone + '\n地址：' + addr +
+               '\n數量：' + qty + ' 組\n總金額：NT$ ' + total.toLocaleString('en-US') + '\n請協助確認付款方式，謝謝！';
+    document.getElementById('orderBox').textContent = text;
+    document.getElementById('orderBox').style.display = 'block';
+    document.getElementById('done').style.display = 'block';
+    document.getElementById('copyBtn').style.display = 'block';
+    document.getElementById('lineBtn').style.display = 'block';
+    document.getElementById('copyBtn').onclick = function(){
+      var b = this;
+      function ok(){ b.textContent = '已 複 製 ✓'; setTimeout(function(){ b.textContent = '複 製 訂 購 資 訊'; }, 2000); }
+      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(ok, ok); }
+      else { var ta=document.createElement('textarea'); ta.value=text; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(_){} document.body.removeChild(ta); ok(); }
+    };
+    document.getElementById('done').scrollIntoView({behavior:'smooth', block:'center'});
+  });
+</script>
+</body>
+</html>
