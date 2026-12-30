@@ -4,138 +4,277 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>天賦數字｜紅包袋加購 NT$188・限量 100 組</title>
-<meta name="description" content="數字主人・天賦密碼 皮革紅包袋加購，限量 100 組，售價 NT$188。金錢靈氣 × 顯化加速，進財・守財・心願實現。">
+<meta name="description" content="數字主人・天賦密碼 皮革紅包袋加購，限量 100 組，售價 NT$188，運費 NT$150、滿 10 組免運。金錢靈氣 × 顯化加速，進財・守財・心願實現。">
 <style>
   :root{
-    --bg:#0f0c08; --panel:#171208; --gold:#c9a24d; --gold-2:#eed88f;
-    --ink:#f3ead6; --muted:#a5936f; --line:#38301f;
+    --bg:#0d0a06; --panel:#161106; --gold:#c9a24d; --gold-2:#eed88f; --gold-3:#8a6d2f;
+    --ink:#f3ead6; --muted:#a5936f; --line:#38301f; --red:#a01b23;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{background:var(--bg);color:var(--ink);font-family:"Noto Serif TC","Songti TC",serif;line-height:1.75;
+  body{background:
+      radial-gradient(1200px 600px at 50% -80px, rgba(201,162,77,.13), transparent 60%),
+      var(--bg);
+    color:var(--ink);font-family:"Noto Serif TC","Songti TC",serif;line-height:1.8;
     -webkit-font-smoothing:antialiased}
-  .wrap{max-width:540px;margin:0 auto;padding:28px 16px 48px;animation:fade .8s ease both}
-  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-  .card{background:var(--panel);border:1px solid var(--gold);border-radius:18px;overflow:hidden}
+  .wrap{max-width:560px;margin:0 auto;padding:34px 16px 56px;animation:fade .9s ease both}
+  @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .card{background:linear-gradient(180deg,#1a1407,var(--panel) 30%);
+    border:1px solid var(--gold-3);border-radius:20px;overflow:hidden;
+    box-shadow:0 30px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(238,216,143,.15)}
+  .herobox{position:relative}
   .hero{width:100%;display:block}
-  .body{padding:28px 26px 34px}
-  .kicker{text-align:center;font-size:14px;letter-spacing:.34em;color:var(--muted)}
-  .title{text-align:center;font-size:26px;letter-spacing:.12em;color:var(--gold-2);font-weight:700;margin-top:6px}
-  .sub{text-align:center;font-size:15.5px;color:var(--muted);letter-spacing:.1em;margin-top:8px}
-  .rule{width:44px;height:1px;background:var(--gold);margin:22px auto;opacity:.85}
-  .pricebox{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line);
-    border-radius:14px;padding:16px 20px;background:rgba(201,162,77,.06)}
-  .pricebox .lbl{font-size:15px;letter-spacing:.24em;color:var(--muted)}
-  .pricebox .price{font-size:34px;color:var(--gold-2);font-weight:700;letter-spacing:.04em}
+  .herobox:after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,transparent 62%,rgba(13,10,6,.55));}
+  .body{padding:34px 30px 40px}
+  .kicker{text-align:center;font-size:13px;letter-spacing:.5em;text-indent:.5em;color:var(--gold)}
+  .title{text-align:center;font-size:29px;letter-spacing:.14em;color:var(--gold-2);font-weight:700;margin-top:10px}
+  .sub{text-align:center;font-size:16px;color:var(--muted);letter-spacing:.16em;margin-top:10px}
+  .orn{display:flex;align-items:center;gap:14px;margin:26px auto 4px;max-width:340px}
+  .orn:before,.orn:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold-3));}
+  .orn:after{background:linear-gradient(90deg,var(--gold-3),transparent)}
+  .orn span{color:var(--gold);font-size:11px;transform:rotate(45deg);display:block;width:7px;height:7px;
+    background:var(--gold);border-radius:1px}
+  .bless{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+  .bless div{flex:1;text-align:center;border:1px solid var(--line);border-radius:12px;padding:14px 4px 12px;
+    background:rgba(201,162,77,.05)}
+  .bless .bt{font-size:19px;color:var(--gold-2);letter-spacing:.3em;text-indent:.3em;font-weight:700}
+  .bless .bs{font-size:12.5px;color:var(--muted);letter-spacing:.12em;margin-top:2px}
+  .story{margin-top:22px;font-size:15.5px;color:#cfc0a0;letter-spacing:.08em;text-align:center;line-height:2}
+  .pricebox{margin-top:26px;display:flex;align-items:center;justify-content:space-between;
+    border:1px solid var(--gold-3);border-radius:14px;padding:18px 22px;
+    background:linear-gradient(180deg,rgba(201,162,77,.12),rgba(201,162,77,.04))}
+  .pricebox .lbl{font-size:15px;letter-spacing:.3em;color:var(--muted)}
+  .pricebox .price{font-size:36px;color:var(--gold-2);font-weight:700;letter-spacing:.03em}
   .pricebox .price small{font-size:16px;color:var(--muted);font-weight:400}
-  .limit{margin-top:12px;text-align:center;font-size:15px;letter-spacing:.3em;color:#ff9d9d}
-  label{display:block;font-size:14px;letter-spacing:.3em;color:var(--gold);margin:26px 0 2px}
-  label:first-child{margin-top:20px}
+  .limit{margin-top:14px;text-align:center;font-size:15px;letter-spacing:.34em;text-indent:.34em;color:#ff9d9d}
+  .shipnote{text-align:center;font-size:14.5px;color:var(--muted);letter-spacing:.14em;margin-top:6px}
+  .flow{display:flex;justify-content:space-between;margin-top:30px;gap:8px}
+  .flow div{flex:1;text-align:center;font-size:13.5px;color:var(--muted);letter-spacing:.14em;
+    border-top:1px solid var(--line);padding-top:10px}
+  .flow b{display:block;color:var(--gold);font-size:14px;letter-spacing:.2em;margin-bottom:2px}
+  .step{margin-top:38px}
+  .stephd{font-size:16.5px;letter-spacing:.26em;color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:9px}
+  label{display:block;font-size:14px;letter-spacing:.3em;color:var(--gold);margin:24px 0 2px}
   input,select{width:100%;background:transparent;border:none;border-bottom:1px solid var(--line);border-radius:0;
     color:var(--ink);font-size:19px;padding:11px 2px;font-family:inherit;letter-spacing:.04em}
   select option{color:#171208}
   input::placeholder{color:#6b5d43;font-size:16px}
   input:focus,select:focus{outline:none;border-bottom-color:var(--gold)}
-  .total{display:flex;justify-content:space-between;align-items:baseline;margin-top:28px;
-    border-top:1px dashed var(--line);padding-top:16px}
+  .sumrow{display:flex;justify-content:space-between;font-size:16.5px;color:var(--muted);margin-top:10px;letter-spacing:.08em}
+  .sumrow b{color:var(--ink);font-weight:600}
+  .sumrow.free b{color:#8fd18b}
+  .total{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;
+    border-top:1px dashed var(--line);padding-top:14px}
   .total .tl{font-size:15px;letter-spacing:.28em;color:var(--muted)}
-  .total .tv{font-size:28px;color:var(--gold-2);font-weight:700}
+  .total .tv{font-size:29px;color:var(--gold-2);font-weight:700}
   .err{display:none;color:#ff9d9d;font-size:14.5px;margin-top:16px;text-align:center;letter-spacing:.06em}
   button{width:100%;margin-top:30px;background:linear-gradient(180deg,#cd2831,#93161d);color:#ffeec2;
     border:1px solid #d8b25e;border-radius:999px;font-size:18.5px;letter-spacing:.42em;text-indent:.42em;
-    padding:18px 0;font-family:inherit;cursor:pointer}
-  .privacy{text-align:center;font-size:13.5px;color:var(--muted);margin-top:20px;letter-spacing:.14em}
-  .done{display:none;text-align:center;padding:12px 10px 6px}
-  .done .big{font-size:25px;color:var(--gold-2);letter-spacing:.3em;text-indent:.3em;margin-bottom:10px}
-  .done p{color:var(--muted);font-size:16px;letter-spacing:.08em}
+    padding:18px 0;font-family:inherit;cursor:pointer;box-shadow:0 10px 24px rgba(147,22,29,.35)}
+  .privacy{text-align:center;font-size:13.5px;color:var(--muted);margin-top:18px;letter-spacing:.14em}
+  .bankbox{display:none;border:1px solid var(--gold-3);border-radius:14px;padding:20px 22px;margin-top:18px;
+    background:rgba(201,162,77,.06);font-size:17px;letter-spacing:.08em;line-height:2}
+  .bankbox .amt{font-size:24px;color:var(--gold-2);font-weight:700;margin-top:8px}
+  .done{display:none;text-align:center;padding:6px 10px 0}
+  .done .big{font-size:23px;color:var(--gold-2);letter-spacing:.24em;text-indent:.24em;margin-bottom:8px}
+  .done p{color:var(--muted);font-size:15.5px;letter-spacing:.06em}
   .orderbox{display:none;text-align:left;background:rgba(201,162,77,.07);border:1px solid var(--line);
-    border-radius:12px;padding:16px 18px;margin-top:18px;font-size:16.5px;white-space:pre-wrap;word-break:break-all}
+    border-radius:12px;padding:16px 18px;margin-top:16px;font-size:16.5px;white-space:pre-wrap;word-break:break-all}
   .linebtn{display:none;width:100%;margin-top:18px;background:#06c755;color:#fff;border:none;
     letter-spacing:.3em;text-indent:.3em;text-decoration:none;text-align:center;border-radius:999px;
     padding:16px 0;font-size:17.5px}
   .copybtn{display:none;width:100%;margin-top:12px;background:transparent;color:var(--gold-2);
-    border:1px solid var(--gold);letter-spacing:.3em;text-indent:.3em;padding:13px 0;font-size:16px}
+    border:1px solid var(--gold);letter-spacing:.3em;text-indent:.3em;padding:13px 0;font-size:16px;box-shadow:none}
+  #step3{display:none}
+  .foot{margin-top:38px;text-align:center;font-size:13px;color:#6b5d43;letter-spacing:.24em}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="card">
-    <img class="hero" src="assets/hero-bags.jpg" alt="數字主人 天賦密碼 皮革紅包袋">
+    <div class="herobox"><img class="hero" src="assets/hero-bags.jpg" alt="數字主人 天賦密碼 皮革紅包袋"></div>
     <div class="body">
       <div class="kicker">數 字 主 人 ・ 天 賦 密 碼</div>
       <div class="title">皮革紅包袋｜加購</div>
-      <div class="sub">金錢靈氣 × 顯化加速<br>進財 ・ 守財 ・ 心願實現</div>
-      <div class="rule"></div>
+      <div class="sub">金錢靈氣 × 顯化加速</div>
+      <div class="orn"><span></span></div>
+
+      <div class="bless">
+        <div><div class="bt">進財</div><div class="bs">迎接豐盛</div></div>
+        <div><div class="bt">守財</div><div class="bs">穩穩留住</div></div>
+        <div><div class="bt">心願實現</div><div class="bs">顯化加速</div></div>
+      </div>
+      <p class="story">把祝福隨身帶著走。<br>一只皮革紅包袋，裝的不只是紅包，<br>是對新一年的期待與底氣。</p>
 
       <div class="pricebox">
         <div class="lbl">加 購 價</div>
         <div class="price"><small>NT$</small> 188 <small>/ 組</small></div>
       </div>
       <div class="limit">限 量 100 組 ・ 售 完 為 止</div>
+      <div class="shipnote">運費 NT$150 ・ 滿 10 組免運費</div>
 
-      <form id="orderForm" novalidate>
-        <label for="fName">大 名</label>
-        <input id="fName" type="text" placeholder="請輸入收件人姓名" autocomplete="name">
-        <label for="fPhone">聯 絡 電 話</label>
-        <input id="fPhone" type="tel" placeholder="09 開頭共 10 碼" autocomplete="tel" inputmode="numeric">
-        <label for="fAddr">收 件 地 址</label>
-        <input id="fAddr" type="text" placeholder="郵遞區號＋縣市區路號" autocomplete="street-address">
-        <label for="fQty">加 購 數 量</label>
-        <select id="fQty">
-          <option value="1">1 組</option><option value="2">2 組</option><option value="3">3 組</option>
-          <option value="4">4 組</option><option value="5">5 組</option><option value="6">6 組</option>
-          <option value="7">7 組</option><option value="8">8 組</option><option value="9">9 組</option>
-          <option value="10">10 組</option>
-        </select>
-        <div class="total"><div class="tl">總 金 額</div><div class="tv" id="totalTv">NT$ 188</div></div>
-        <div class="err" id="err"></div>
-        <button type="submit">產 生 訂 購 資 訊</button>
-        <div class="privacy">按下後會產生訂購資訊，再傳到官方 LINE 完成訂購與付款確認</div>
-      </form>
-
-      <div class="done" id="done">
-        <div class="big">訂購資訊已產生</div>
-        <p>請複製下方資訊，前往官方 LINE 貼上傳送，<br>我們確認付款後就會把紅包袋寄出。</p>
+      <div class="flow">
+        <div><b>STEP 1</b>填寫訂購資料</div>
+        <div><b>STEP 2</b>依資訊匯款</div>
+        <div><b>STEP 3</b>回填末五碼通知</div>
       </div>
-      <div class="orderbox" id="orderBox"></div>
-      <button class="copybtn" id="copyBtn" type="button">複 製 訂 購 資 訊</button>
-      <a class="linebtn" id="lineBtn" href="https://line.me/R/ti/p/@866lmthj" target="_blank" rel="noopener">前 往 官 方 LINE 傳 送</a>
+
+      <div class="step">
+        <div class="stephd">STEP 1｜填寫訂購與收件資料</div>
+        <form id="orderForm" novalidate>
+          <label for="fName">大 名</label>
+          <input id="fName" type="text" placeholder="請輸入收件人姓名" autocomplete="name">
+          <label for="fPhone">聯 絡 電 話</label>
+          <input id="fPhone" type="tel" placeholder="09 開頭共 10 碼" autocomplete="tel" inputmode="numeric">
+          <label for="fMethod">收 件 方 式</label>
+          <select id="fMethod">
+            <option value="郵寄到府">郵寄到府</option>
+            <option value="7-11 店到店">7-11 店到店</option>
+            <option value="全家店到店">全家店到店</option>
+          </select>
+          <label for="fAddr" id="addrLbl">收 件 地 址</label>
+          <input id="fAddr" type="text" placeholder="郵遞區號＋縣市區路號" autocomplete="street-address">
+          <label for="fQty">加 購 數 量</label>
+          <select id="fQty">
+            <option value="1">1 組</option><option value="2">2 組</option><option value="3">3 組</option>
+            <option value="4">4 組</option><option value="5">5 組</option><option value="6">6 組</option>
+            <option value="7">7 組</option><option value="8">8 組</option><option value="9">9 組</option>
+            <option value="10">10 組（免運費）</option>
+          </select>
+          <div style="margin-top:22px">
+            <div class="sumrow"><span>商品小計</span><b id="subTv">NT$ 188</b></div>
+            <div class="sumrow" id="shipRow"><span>運費</span><b id="shipTv">NT$ 150</b></div>
+            <div class="total"><div class="tl">應 匯 總 額</div><div class="tv" id="totalTv">NT$ 338</div></div>
+          </div>
+          <div class="err" id="err"></div>
+          <button type="submit">建 立 訂 單</button>
+          <div class="privacy">建立訂單後，請依 STEP 2 匯款資訊完成付款</div>
+        </form>
+      </div>
+
+      <div class="step" id="step2" style="display:none">
+        <div class="stephd">STEP 2｜匯款資訊</div>
+        <div class="done" id="done">
+          <div class="big">訂單已建立</div>
+          <p>訂單編號 <span id="oidText" style="color:var(--gold-2)"></span><br>請依下方資訊完成匯款。</p>
+        </div>
+        <div class="bankbox" id="bankBox">
+          銀行：郵局（700）<br>
+          分行：員林西門郵局<br>
+          帳號：00815000107725<br>
+          戶名：張佳玲
+          <div class="amt">應匯金額：<span id="amtText"></span></div>
+        </div>
+        <div class="orderbox" id="orderBox"></div>
+        <button class="copybtn" id="copyBtn" type="button">複 製 訂 購 資 訊</button>
+      </div>
+
+      <div class="step" id="step3">
+        <div class="stephd">STEP 3｜匯款完成・通知我們</div>
+        <label for="fLast5">匯 款 帳 號 末 五 碼</label>
+        <input id="fLast5" type="tel" placeholder="請輸入匯款帳號末五碼" inputmode="numeric" maxlength="5">
+        <a class="linebtn" id="lineBtn" href="https://lin.ee/ZUqGNka" target="_blank" rel="noopener">前 往 官 方 LINE 通 知</a>
+        <div class="privacy">先複製訂購資訊，再前往官方 LINE 貼上並補上末五碼傳送即可</div>
+      </div>
+
+      <div class="foot">數 字 主 人 ・ 天 賦 密 碼</div>
     </div>
   </div>
 </div>
 <script>
-  var PRICE = 188;
-  var qtyEl = document.getElementById('fQty');
-  var totalTv = document.getElementById('totalTv');
-  function updTotal(){ totalTv.textContent = 'NT$ ' + (PRICE * parseInt(qtyEl.value,10)).toLocaleString('en-US'); }
-  qtyEl.addEventListener('change', updTotal); updTotal();
+  var PRICE = 188, SHIP = 150, FREE_QTY = 10;
+  /* Google 表單同步設定（建立後填入） */
+  var FORMCFG = { action: "", eOrder:"", eName:"", ePhone:"", eMethod:"", eAddr:"", eQty:"", eSub:"", eShip:"", eTotal:"" };
 
+  var qtyEl = document.getElementById('fQty');
+  var methodEl = document.getElementById('fMethod');
+  function calc(){
+    var q = parseInt(qtyEl.value,10);
+    var sub = PRICE * q, ship = q >= FREE_QTY ? 0 : SHIP;
+    return { q:q, sub:sub, ship:ship, total:sub + ship };
+  }
+  function upd(){
+    var c = calc();
+    document.getElementById('subTv').textContent = 'NT$ ' + c.sub.toLocaleString('en-US');
+    document.getElementById('shipTv').textContent = c.ship === 0 ? '免運費' : 'NT$ ' + c.ship;
+    document.getElementById('shipRow').className = 'sumrow' + (c.ship === 0 ? ' free' : '');
+    document.getElementById('totalTv').textContent = 'NT$ ' + c.total.toLocaleString('en-US');
+  }
+  qtyEl.addEventListener('change', upd); upd();
+
+  methodEl.addEventListener('change', function(){
+    var lbl = document.getElementById('addrLbl'), inp = document.getElementById('fAddr');
+    if(methodEl.value === '郵寄到府'){ lbl.textContent = '收 件 地 址'; inp.placeholder = '郵遞區號＋縣市區路號'; }
+    else { lbl.textContent = '取 貨 門 市 名 稱'; inp.placeholder = '例如：7-11 ○○門市'; }
+  });
+
+  var orderText = '', orderId = '';
   document.getElementById('orderForm').addEventListener('submit', function(e){
     e.preventDefault();
     var name = document.getElementById('fName').value.trim();
     var phone = document.getElementById('fPhone').value.trim();
     var addr = document.getElementById('fAddr').value.trim();
-    var qty = parseInt(qtyEl.value,10);
+    var method = methodEl.value;
+    var c = calc();
     var err = document.getElementById('err');
     function fail(msg){ err.textContent = msg; err.style.display = 'block'; }
     err.style.display = 'none';
     if(!name) return fail('請填寫大名');
     if(!/^\d{10}$/.test(phone)) return fail('電話請填 10 碼數字');
-    if(!addr) return fail('請填寫收件地址');
-    var total = PRICE * qty;
-    var text = '【紅包袋加購訂購】\n姓名：' + name + '\n電話：' + phone + '\n地址：' + addr +
-               '\n數量：' + qty + ' 組\n總金額：NT$ ' + total.toLocaleString('en-US') + '\n請協助確認付款方式，謝謝！';
-    document.getElementById('orderBox').textContent = text;
-    document.getElementById('orderBox').style.display = 'block';
+    if(!addr) return fail(method === '郵寄到府' ? '請填寫收件地址' : '請填寫取貨門市名稱');
+
+    var now = new Date();
+    var ymd = now.getFullYear().toString() +
+      String(now.getMonth()+1).padStart(2,'0') + String(now.getDate()).padStart(2,'0');
+    orderId = 'RB' + ymd + '-' + Math.floor(1000 + Math.random()*9000);
+
+    /* 同步登記到 Google 表單 */
+    if(FORMCFG.action){
+      try{
+        var fd = new FormData();
+        fd.append(FORMCFG.eOrder, orderId);
+        fd.append(FORMCFG.eName, name);
+        fd.append(FORMCFG.ePhone, phone);
+        fd.append(FORMCFG.eMethod, method);
+        fd.append(FORMCFG.eAddr, addr);
+        fd.append(FORMCFG.eQty, String(c.q));
+        fd.append(FORMCFG.eSub, String(c.sub));
+        fd.append(FORMCFG.eShip, String(c.ship));
+        fd.append(FORMCFG.eTotal, String(c.total));
+        fetch(FORMCFG.action, { method:'POST', mode:'no-cors', body: fd });
+      }catch(_){}
+    }
+
+    orderText = '【紅包袋加購訂單】\n訂單編號：' + orderId + '\n姓名：' + name + '\n電話：' + phone +
+      '\n收件方式：' + method + '\n' + (method === '郵寄到府' ? '地址：' : '門市：') + addr +
+      '\n數量：' + c.q + ' 組\n商品小計：NT$ ' + c.sub.toLocaleString('en-US') +
+      '\n運費：' + (c.ship === 0 ? '免運費' : 'NT$ ' + c.ship) +
+      '\n應匯總額：NT$ ' + c.total.toLocaleString('en-US');
+
+    document.getElementById('oidText').textContent = orderId;
+    document.getElementById('amtText').textContent = 'NT$ ' + c.total.toLocaleString('en-US');
+    document.getElementById('orderBox').textContent = orderText;
+    document.getElementById('step2').style.display = 'block';
     document.getElementById('done').style.display = 'block';
+    document.getElementById('bankBox').style.display = 'block';
+    document.getElementById('orderBox').style.display = 'block';
     document.getElementById('copyBtn').style.display = 'block';
+    document.getElementById('step3').style.display = 'block';
     document.getElementById('lineBtn').style.display = 'block';
-    document.getElementById('copyBtn').onclick = function(){
-      var b = this;
-      function ok(){ b.textContent = '已 複 製 ✓'; setTimeout(function(){ b.textContent = '複 製 訂 購 資 訊'; }, 2000); }
-      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(ok, ok); }
-      else { var ta=document.createElement('textarea'); ta.value=text; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(_){} document.body.removeChild(ta); ok(); }
-    };
-    document.getElementById('done').scrollIntoView({behavior:'smooth', block:'center'});
+    document.getElementById('step2').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var b = this;
+    var last5 = document.getElementById('fLast5').value.trim();
+    var text = orderText + (last5 ? '\n匯款末五碼：' + last5 : '');
+    function ok(){ b.textContent = '已 複 製 ✓'; setTimeout(function(){ b.textContent = '複 製 訂 購 資 訊'; }, 2000); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(ok, ok); }
+    else { var ta=document.createElement('textarea'); ta.value=text; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(_){} document.body.removeChild(ta); ok(); }
+  });
+  document.getElementById('lineBtn').addEventListener('click', function(){
+    var last5 = document.getElementById('fLast5').value.trim();
+    if(last5) document.getElementById('copyBtn').click();
   });
 </script>
 </body>
