@@ -7,29 +7,23 @@
 <meta name="description" content="數字主人・天賦密碼 皮革紅包袋贈品登記，至 12/30 23:59 截止。">
 <style>
   :root{
-    --bg:#0f0c08; --gold:#c9a24d; --gold-2:#eed88f; --red:#c2242c;
+    --bg:#0f0c08; --panel:#171208; --gold:#c9a24d; --gold-2:#eed88f;
     --ink:#f3ead6; --muted:#a5936f; --line:#38301f;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   body{background:var(--bg);color:var(--ink);font-family:"Noto Serif TC","Songti TC",serif;line-height:1.75;
     -webkit-font-smoothing:antialiased}
-  .wrap{max-width:520px;margin:0 auto;padding:44px 26px 64px;animation:fade .8s ease both}
+  .wrap{max-width:540px;margin:0 auto;padding:28px 16px 48px;animation:fade .8s ease both}
   @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-  .brand{text-align:center;letter-spacing:.55em;text-indent:.55em;font-size:15px;color:var(--gold)}
-  .brand-sub{text-align:center;letter-spacing:.34em;text-indent:.34em;font-size:12.5px;color:var(--muted);margin-top:5px}
-  .rule{width:44px;height:1px;background:var(--gold);margin:20px auto 26px;opacity:.8}
-  .product{width:100%;display:block;border-radius:14px;border:1px solid var(--line)}
-  h1{text-align:center;font-size:30px;font-weight:600;letter-spacing:.28em;text-indent:.28em;color:var(--gold-2);margin:30px 0 6px}
-  .gift{text-align:center;font-size:16px;color:var(--ink);letter-spacing:.14em}
-  .teacher{margin-top:34px;text-align:center}
-  .teacher img{width:100%;max-width:340px;display:block;margin:0 auto;border-radius:14px;border:1px solid var(--gold)}
-  .teacher .t-name{font-size:23px;letter-spacing:.3em;text-indent:.3em;color:var(--gold-2);margin-top:18px}
-  .teacher .t-role{font-size:14.5px;color:var(--muted);letter-spacing:.16em;margin-top:4px}
-  .deadline{margin:30px auto 4px;text-align:center;font-size:15px;letter-spacing:.22em;color:var(--muted)}
+  .card{background:var(--panel);border:1px solid var(--gold);border-radius:18px;overflow:hidden}
+  .hero{width:100%;display:block}
+  .body{padding:28px 26px 34px}
+  .deadline{text-align:center;font-size:15px;letter-spacing:.22em;color:var(--muted)}
   .deadline b{color:var(--gold-2);font-size:22px;letter-spacing:.14em;font-weight:600}
-  form{margin-top:26px}
+  .rule{width:44px;height:1px;background:var(--gold);margin:20px auto 4px;opacity:.85}
+  form{margin-top:8px}
   label{display:block;font-size:14px;letter-spacing:.3em;color:var(--gold);margin:26px 0 2px}
-  label:first-child{margin-top:0}
+  label:first-child{margin-top:14px}
   input{width:100%;background:transparent;border:none;border-bottom:1px solid var(--line);border-radius:0;
     color:var(--ink);font-size:19px;padding:11px 2px;font-family:inherit;letter-spacing:.04em}
   input::placeholder{color:#6b5d43;font-size:16px}
@@ -40,50 +34,41 @@
     padding:18px 0;font-family:inherit;cursor:pointer}
   button:disabled{opacity:.45;cursor:not-allowed}
   .privacy{text-align:center;font-size:13.5px;color:var(--muted);margin-top:20px;letter-spacing:.14em}
-  .done,.closed{display:none;text-align:center;padding:44px 10px 10px}
+  .done,.closed{display:none;text-align:center;padding:12px 10px 6px}
   .done .big,.closed .big{font-size:25px;color:var(--gold-2);letter-spacing:.3em;text-indent:.3em;margin-bottom:10px}
   .done p,.closed p{color:var(--muted);font-size:16px;letter-spacing:.08em}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="brand">數字主人</div>
-  <div class="brand-sub">天賦密碼 ・ DIGITAL TALENT CODE</div>
-  <div class="rule"></div>
+  <div class="card">
+    <img class="hero" src="assets/hero.jpg" alt="數字主人 天賦密碼 皮革紅包袋 — 玲玲老師">
+    <div class="body">
+      <div class="deadline" id="cdWrap">登記至 12/30 23:59 ・ 剩餘 <b id="cd">--:--:--</b></div>
+      <div class="rule"></div>
 
-  <img class="product" src="assets/hero-bags.jpg" alt="數字主人 天賦密碼 皮革紅包袋">
+      <form id="giftForm" novalidate>
+        <label for="fName">大名</label>
+        <input id="fName" type="text" autocomplete="name" placeholder="請輸入姓名">
+        <label for="fPhone">聯絡電話</label>
+        <input id="fPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="手機 10 碼，如 0912345678">
+        <label for="fAddr">收件地址</label>
+        <input id="fAddr" type="text" autocomplete="street-address" placeholder="含郵遞區號，如 403 台中市西區…">
+        <div class="err" id="errBox"></div>
+        <button type="submit" id="submitBtn">送出登記</button>
+        <p class="privacy">資料僅供本次贈品寄送使用，不作其他用途</p>
+      </form>
 
-  <h1>紅包袋贈品登記</h1>
-  <p class="gift">皮革紅包袋 ・ 金錢靈氣 × 顯化加速</p>
+      <div class="done" id="doneBox">
+        <div class="big">登記完成</div>
+        <p>收到囉！我們會盡快把紅包袋寄出<br>謝謝你的參與</p>
+      </div>
 
-  <div class="teacher">
-    <img src="assets/teacher-lg.jpg" alt="玲玲老師">
-    <div class="t-name">玲玲老師</div>
-    <div class="t-role">數字主人創辦人 ・ 水晶設計師 ・ 金錢靈氣療癒師</div>
-  </div>
-
-  <div class="deadline" id="cdWrap">登記至 12/30 23:59 ・ 剩餘 <b id="cd">--:--:--</b></div>
-
-  <form id="giftForm" novalidate>
-    <label for="fName">大名</label>
-    <input id="fName" type="text" autocomplete="name" placeholder="請輸入姓名">
-    <label for="fPhone">聯絡電話</label>
-    <input id="fPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="手機 10 碼，如 0912345678">
-    <label for="fAddr">收件地址</label>
-    <input id="fAddr" type="text" autocomplete="street-address" placeholder="含郵遞區號，如 403 台中市西區…">
-    <div class="err" id="errBox"></div>
-    <button type="submit" id="submitBtn">送出登記</button>
-    <p class="privacy">資料僅供本次贈品寄送使用，不作其他用途</p>
-  </form>
-
-  <div class="done" id="doneBox">
-    <div class="big">登記完成</div>
-    <p>收到囉！我們會盡快把紅包袋寄出<br>謝謝你的參與</p>
-  </div>
-
-  <div class="closed" id="closedBox">
-    <div class="big">登記已截止</div>
-    <p>本次紅包袋贈品登記已於 12/30 23:59 截止<br>謝謝大家的參與</p>
+      <div class="closed" id="closedBox">
+        <div class="big">登記已截止</div>
+        <p>本次紅包袋贈品登記已於 12/30 23:59 截止<br>謝謝大家的參與</p>
+      </div>
+    </div>
   </div>
 </div>
 
