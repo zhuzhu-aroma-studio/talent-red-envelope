@@ -30,6 +30,9 @@
   .orn{display:flex;align-items:center;gap:14px;margin:24px auto 2px;max-width:360px}
   .orn:before,.orn:after{content:"";flex:1;height:1px;background:var(--gold)}
   .orn i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg);border-radius:1px}
+  .prodfig{margin-top:22px;border:2px solid var(--gold);border-radius:16px;overflow:hidden;background:#1c0407}
+  .prodfig img{width:100%;display:block}
+  .prodfig figcaption{text-align:center;font-size:15.5px;color:var(--muted);letter-spacing:.18em;padding:10px 6px 12px}
   .bless{display:flex;gap:10px;margin-top:22px}
   .bless div{flex:1;text-align:center;border:1.5px solid var(--gold);border-radius:14px;padding:16px 2px 13px;
     background:rgba(212,175,90,.13)}
@@ -89,12 +92,15 @@
 <body>
 <div class="wrap">
   <div class="card">
-    <img class="hero" src="assets/hero.jpg" alt="數字主人 天賦密碼 皮革紅包袋">
     <div class="body">
       <div class="kicker">數 字 主 人 ・ 天 賦 密 碼</div>
       <div class="title">皮革紅包袋｜加購</div>
       <div class="sub">金錢靈氣 × 顯化加速</div>
       <div class="orn"><i></i></div>
+      <figure class="prodfig">
+        <img src="assets/bags-product.jpg" alt="皮革紅包袋 正面與背面">
+        <figcaption>正面｜金錢靈氣符文 ・ 背面｜四角顯化符文</figcaption>
+      </figure>
 
       <div class="bless">
         <div><div class="bt">進財</div><div class="bs">迎接豐盛</div></div>
