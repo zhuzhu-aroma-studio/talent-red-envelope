@@ -16,11 +16,13 @@
       linear-gradient(180deg,#2c070c, var(--bg) 40%);
     color:var(--ink);font-family:"Noto Serif TC","Songti TC",serif;line-height:1.85;
     -webkit-font-smoothing:antialiased}
-  .wrap{max-width:580px;margin:0 auto;padding:26px 14px 52px;animation:fade .8s ease both}
+  .bgfx{position:fixed;inset:0;z-index:0;background:url('assets/hero.jpg') center 18%/cover no-repeat;filter:blur(15px) brightness(.52) saturate(1.15);transform:scale(1.18)}
+  .bgfx:after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 0%,rgba(64,9,15,.18),rgba(28,3,6,.66))}
+  .wrap{max-width:580px;margin:0 auto;padding:26px 14px 52px;animation:fade .8s ease both;position:relative;z-index:1}
   @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-  .card{background:linear-gradient(180deg,var(--panel2),var(--panel) 34%);
+  .card{background:rgba(43,7,12,.55);-webkit-backdrop-filter:blur(20px) saturate(1.35);backdrop-filter:blur(20px) saturate(1.35);
     border:2px solid var(--gold);border-radius:22px;overflow:hidden;
-    box-shadow:0 24px 50px rgba(0,0,0,.55)}
+    box-shadow:0 24px 60px rgba(0,0,0,.55)}
   .hero{width:100%;display:block}
   .body{padding:30px 26px 38px}
   .kicker{text-align:center;font-size:16px;letter-spacing:.44em;text-indent:.44em;color:var(--gold-2)}
@@ -33,11 +35,11 @@
   .prodfig{margin-top:22px;border:2px solid var(--gold);border-radius:16px;overflow:hidden;background:#1c0407}
   .prodfig img{width:100%;display:block}
   .prodfig figcaption{text-align:center;font-size:15.5px;color:var(--muted);letter-spacing:.18em;padding:10px 6px 12px}
-  .bless{display:flex;gap:10px;margin-top:22px}
-  .bless div{flex:1;text-align:center;border:1.5px solid var(--gold);border-radius:14px;padding:16px 2px 13px;
-    background:rgba(212,175,90,.13)}
-  .bless .bt{font-size:24px;color:#fff;letter-spacing:.24em;text-indent:.24em;font-weight:900}
-  .bless .bs{font-size:15px;color:var(--muted);letter-spacing:.1em;margin-top:3px}
+  .bless{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:22px}
+  .bless div{text-align:center;border:1.5px solid var(--gold);border-radius:14px;padding:16px 2px 13px;
+    background:rgba(212,175,90,.13);display:flex;flex-direction:column;justify-content:center;gap:4px}
+  .bless .bt{font-size:23px;color:#fff;letter-spacing:.12em;font-weight:900;white-space:nowrap}
+  .bless .bs{font-size:15px;color:var(--muted);letter-spacing:.08em;white-space:nowrap}
   .story{margin-top:22px;font-size:18.5px;color:#f0e2c4;letter-spacing:.06em;text-align:center;line-height:2.05}
   .pricebox{margin-top:26px;display:flex;align-items:center;justify-content:space-between;
     border:2px solid var(--gold);border-radius:16px;padding:20px 24px;
@@ -90,7 +92,8 @@
 </style>
 </head>
 <body>
-<div class="wrap">
+
+  <div class="bgfx"></div><div class="wrap">
   <div class="card">
     <div class="body">
       <div class="kicker">數 字 主 人 ・ 天 賦 密 碼</div>
